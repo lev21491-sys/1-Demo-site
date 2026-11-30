@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#111315">
-<meta name="description" content="Автомастерская №1 в Яровом. Контакты, адрес и информация для записи на обслуживание автомобиля.">
-<title>АВТОМАСТЕРСКАЯ №1 — Яровое</title>
+<meta name="description" content="ИдеалАВТО — автомастерская в Славгороде. Адрес, телефон и режим работы.">
+<title>ИдеалАВТО — автомастерская в Славгороде</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
@@ -26,7 +26,7 @@ header{position:sticky;top:0;z-index:20;background:#111315eF;border-bottom:1px s
 .btn:not(.outline):hover::before{filter:drop-shadow(0 0 7px #ff5b24) brightness(1.1);transform:scale(1.12)}
 .btn:not(.outline)::before{transition:transform .2s,filter .2s}
 .hero{position:relative;min-height:670px;display:flex;align-items:center;overflow:hidden;background:#171a1d}
-.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 78% 52%,#ff5b2438 0%,transparent 42%),linear-gradient(90deg,#101214 0%,#101214f5 30%,#101214b8 56%,#10121455 100%),linear-gradient(0deg,#101214 0%,transparent 35%);transform:scale(1.015);animation:heroGlow 5s ease-in-out infinite alternate}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 78% 52%,#ff5b2438 0%,transparent 42%),linear-gradient(90deg,#101214 0%,#101214f5 30%,#101214b8 56%,#10121455 100%),linear-gradient(0deg,#101214 0%,transparent 35%),linear-gradient(120deg,#171a1d,#25201d 55%,#111315);transform:scale(1.015);animation:heroGlow 5s ease-in-out infinite alternate}
 .hero:before{content:"";position:absolute;z-index:1;right:9%;top:12%;width:42%;height:72%;pointer-events:none;background:radial-gradient(ellipse,#ff6a1b22 0%,#ff4a0b0c 38%,transparent 70%);filter:blur(24px);animation:firePulse 2.8s ease-in-out infinite alternate}
 @keyframes heroGlow{from{filter:brightness(.88)}to{filter:brightness(1.12)}}@keyframes firePulse{from{opacity:.55;transform:scale(.96)}to{opacity:1;transform:scale(1.05)}}
 .hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(135deg,transparent 0 42px,#ffffff05 43px 44px),radial-gradient(ellipse at 82% 78%,#ff5b2440,transparent 32%)}
@@ -41,64 +41,57 @@ h1,h2,h3,p{margin-top:0}h1{font:700 clamp(52px,8vw,100px)/.96 Oswald,sans-serif;
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-card{background:var(--panel);border:1px solid var(--line);padding:30px}.contact-card h3{font:600 22px Oswald,sans-serif;text-transform:uppercase;margin-bottom:20px}.contact-line{display:flex;gap:13px;align-items:flex-start;margin:18px 0}.contact-line svg{width:19px;height:19px;color:var(--orange);flex:none;margin-top:2px}.contact-line strong{display:block;font-size:14px}.contact-line small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
 footer{padding:28px 0;border-top:1px solid var(--line);color:#788187;font-size:10px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .mobile-call{display:none}
-@media(max-width:850px){.navlinks{display:none}.hero{min-height:620px}.hero-bg{background-position:right 1% center;background-size:auto,auto,auto}.about-grid,.reviews-layout{grid-template-columns:1fr;gap:30px}.about-photo{min-height:340px}.review-intro{position:static}.services-grid{grid-template-columns:repeat(2,1fr)}.section{padding:76px 0}.section-head{display:block}.section-head .section-desc{margin-top:15px}}
-@media(max-width:580px){.container{width:min(var(--max),calc(100% - 30px))}.nav{height:68px}.brand{font-size:12px}.nav>.btn{padding:11px 12px;font-size:10px}.hero{min-height:650px}.hero-bg{background-image:radial-gradient(ellipse at 78% 55%,#ff5b2430 0%,transparent 45%),linear-gradient(90deg,#101214f7 0%,#101214e8 55%,#101214a8 100%),linear-gradient(0deg,#101214 0%,transparent 55%);background-position:center,right 0% center,center;background-size:auto,auto,auto}.hero-content{padding:76px 0}.hero-copy{font-size:14px}.hero-meta{gap:16px;margin-top:38px}.services-grid{grid-template-columns:1fr}.service{min-height:170px}.section{padding:65px 0}.contact-grid{grid-template-columns:1fr}.contact-band-inner{display:block}.contact-band .btn{margin-top:20px}.about-photo{min-height:270px}.review-card{padding:20px}.mobile-call{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:30;box-shadow:0 10px 35px #0008}.footer-inner{padding-bottom:54px}}
+@media(max-width:850px){.navlinks{display:none}.hero{min-height:620px}.hero-bg{background-position:right 1% center;background-size:auto,auto,auto,min(75vw,590px) auto}.about-grid,.reviews-layout{grid-template-columns:1fr;gap:30px}.about-photo{min-height:340px}.review-intro{position:static}.services-grid{grid-template-columns:repeat(2,1fr)}.section{padding:76px 0}.section-head{display:block}.section-head .section-desc{margin-top:15px}}
+@media(max-width:580px){.container{width:min(var(--max),calc(100% - 30px))}.nav{height:68px}.brand{font-size:12px}.nav>.btn{padding:11px 12px;font-size:10px}.hero{min-height:650px}.hero-bg{background-image:radial-gradient(ellipse at 78% 55%,#ff5b2430 0%,transparent 45%),linear-gradient(90deg,#101214f7 0%,#101214e8 55%,#101214a8 100%),linear-gradient(0deg,#101214 0%,transparent 55%),linear-gradient(120deg,#171a1d,#25201d 55%,#111315);background-position:center;background-size:cover}.hero-content{padding:76px 0}.hero-copy{font-size:14px}.hero-meta{gap:16px;margin-top:38px}.services-grid{grid-template-columns:1fr}.service{min-height:170px}.section{padding:65px 0}.contact-grid{grid-template-columns:1fr}.contact-band-inner{display:block}.contact-band .btn{margin-top:20px}.about-photo{min-height:270px}.review-card{padding:20px}.mobile-call{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:30;box-shadow:0 10px 35px #0008}.footer-inner{padding-bottom:54px}}
 </style>
 </head>
 <body>
 <div class="topline"></div>
 <header><div class="container nav">
-<a class="brand" href="#top"><span>АВТОМАСТЕРСКАЯ<small>ЯРОВОЕ · АЛТАЙСКИЙ КРАЙ</small></span></a>
+<a class="brand" href="#top"><span>ИдеалАВТО<small>АВТОМАСТЕРСКАЯ · СЛАВГОРОД</small></span></a>
 <nav class="navlinks"><a href="#about">О мастерской</a><a href="#services">Направления</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
-<a class="btn" href="tel:+79836094199"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 11.2 19a19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7.7 9.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.7 2.7Z"/></svg>Позвонить</a>
+<a class="btn" href="tel:+79231667425"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 11.2 19a19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7.7 9.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.7 2.7Z"/></svg>Позвонить</a>
 </div></header>
 <main id="top">
 <section class="hero"><div class="hero-bg"></div><div class="container"><div class="hero-content">
-<div class="kicker">Автосервис · Яровое</div>
-<h1>ТЕХНИКА<br>ДОЛЖНА<br><span>РАБОТАТЬ.</span></h1>
-<p class="hero-copy">Автомастерская №1 — место, где можно обсудить проблему с автомобилем, уточнить стоимость работ и договориться о визите.</p>
-<div class="hero-actions"><a class="btn" href="tel:+79836094199">Связаться с мастером <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a><a class="btn outline" href="#services">Посмотреть направления</a></div>
-<div class="hero-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>40 лет Октября, 1В</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Пн–Пт · 09:00–18:00</span></div>
+<div class="kicker">Автомастерская · Славгород</div>
+<h1>ВАШ АВТОМОБИЛЬ<br><span>В НАДЁЖНЫХ РУКАХ.</span></h1>
+<p class="hero-copy">ИдеалАВТО — автомастерская в Славгороде. Позвоните, чтобы уточнить возможность ремонта, стоимость работ и удобное время визита.</p>
+<div class="hero-actions"><a class="btn" href="tel:+79231667425">Связаться с мастерской <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a><a class="btn outline" href="#services">Посмотреть направления</a></div>
+<div class="hero-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>ул. Фридриха Энгельса, 24А</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>09:00–18:00 · перерыв 13:00–14:00</span></div>
 </div></div></section>
 
 <section class="section" id="about"><div class="container about-grid">
-<div class="about-photo"><div class="photo-tag">Автомастерская №1 · Яровое</div></div>
+<div class="about-photo"><div class="photo-tag">ИдеалАВТО · Славгород</div></div>
 <div class="about-text"><div class="overline">01 / О мастерской</div><h2>Сначала разобраться.<br>Потом ремонтировать.</h2>
-<p>Когда автомобиль начинает вести себя непривычно, важно спокойно описать проблему и обсудить дальнейшие действия с мастером. Позвоните заранее: расскажите о машине и симптомах, чтобы уточнить, смогут ли принять ваш автомобиль.</p>
-<div class="fact-row"><span class="fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 13h16l-2-6H6l-2 6Z"/><path d="M5 13v5h14v-5M8 18v2m8-2v2M7 13l1.5 2h7L17 13"/></svg></span><span><strong>Обслуживание автомобилей</strong><small>Возможность работ уточняйте у мастера</small></span></div>
-<div class="fact-row"><span class="fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18l3 3 5.3-5.3a5 5 0 0 0 6.4-6.4L14 13l-3-3 3.7-3.7Z"/></svg></span><span><strong>Обсуждение неисправности</strong><small>Опишите симптомы до приезда</small></span></div>
-<div class="fact-row"><span class="fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18m-8-9h16"/><circle cx="12" cy="12" r="9"/></svg></span><span><strong>Согласование стоимости</strong><small>Уточните цену и сроки заранее</small></span></div>
+<p>Свяжитесь с мастерской, расскажите о своём автомобиле и опишите задачу. Сотрудники смогут уточнить, выполняют ли нужную работу, сколько она стоит и когда можно приехать.</p>
+<div class="fact-row"><span class="fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 13h16l-2-6H6l-2 6Z"/><path d="M5 13v5h14v-5M8 18v2m8-2v2M7 13l1.5 2h7L17 13"/></svg></span><span><strong>Уточнение услуги</strong><small>Расскажите, какая помощь нужна вашему автомобилю</small></span></div>
+<div class="fact-row"><span class="fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18l3 3 5.3-5.3a5 5 0 0 0 6.4-6.4L14 13l-3-3 3.7-3.7Z"/></svg></span><span><strong>Консультация перед визитом</strong><small>Уточните возможность ремонта по телефону</small></span></div>
+<div class="fact-row"><span class="fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18m-8-9h16"/><circle cx="12" cy="12" r="9"/></svg></span><span><strong>Стоимость и время</strong><small>Обсудите детали до приезда</small></span></div>
 </div></div></section>
 
 <section class="section dark" id="services"><div class="container">
-<div class="section-head"><div><div class="overline">02 / Направления работ</div><h2>С чем можно обратиться</h2></div><p class="section-desc">Ниже — направления, которые упоминаются в открытых справочных материалах и отзывах о мастерской. Это не официальный прайс: возможность конкретной работы подтвердите по телефону.</p></div>
+<div class="section-head"><div><div class="overline">02 / Перед обращением</div><h2>Уточните детали заранее</h2></div><p class="section-desc">В открытой карточке мастерской не приведён подробный перечень услуг. Позвоните и уточните, выполняют ли нужную работу и есть ли возможность принять автомобиль.</p></div>
 <div class="services-grid">
-<article class="service"><div class="number">01 — ХОДОВАЯ</div><h3>Подвеска и ходовая часть</h3><p>Проверка и ремонт элементов ходовой. Состав работ и запись согласуются с мастером.</p></article>
-<article class="service"><div class="number">02 — ОБСЛУЖИВАНИЕ</div><h3>Масло и расходники</h3><p>В отзывах упоминаются замена масла, фильтров и свечей. Уточните доступность услуги.</p></article>
-<article class="service"><div class="number">03 — ТРАНСМИССИЯ</div><h3>Привод и кардан</h3><p>Есть упоминание замены подвесного подшипника кардана. Детали — по телефону.</p></article>
-<article class="service"><div class="number">04 — ВЫХЛОП</div><h3>Выхлопная система</h3><p>В отзывах встречается пример ремонта глушителя. Возможность сварочных работ уточняйте.</p></article>
-<article class="service"><div class="number">05 — РУЛЕВОЕ</div><h3>Рулевое управление</h3><p>Упоминаются отдельные работы с ремнём гидроусилителя. Необходимость ремонта определяет мастер.</p></article>
-<article class="service"><div class="number">06 — ДРУГИЕ РАБОТЫ</div><h3>Другие неисправности</h3><p>Опишите проблему и марку автомобиля — мастер подскажет, подходит ли задача мастерской.</p></article>
+<article class="service"><div class="number">01 — ВОПРОС</div><h3>Опишите задачу</h3><p>Назовите марку автомобиля и расскажите, что требуется сделать.</p></article>
+<article class="service"><div class="number">02 — УСЛУГА</div><h3>Уточните возможность</h3><p>Спросите, выполняет ли мастерская нужный вид работ.</p></article>
+<article class="service"><div class="number">03 — ВИЗИТ</div><h3>Согласуйте время</h3><p>Уточните стоимость, сроки и когда можно приехать.</p></article>
 </div>
-<div class="note">Важно: перечень составлен по открытым упоминаниям, а не предоставлен владельцем. До публикации официальной версии все услуги нужно согласовать с мастерской.</div>
 </div></section>
 
 <section class="section" id="reviews"><div class="container reviews-layout">
-<div class="review-intro"><div class="overline">03 / Мнение клиентов</div><h2>Что отмечают<br>в отзывах</h2><p>В открытых отзывах встречаются повторяющиеся темы. Здесь они переданы кратко, без выдуманных цитат и без подмены оригинальных отзывов.</p></div>
-<div class="review-cards">
-<article class="review-card"><div class="review-card-top"><span class="review-label">Качество работ</span><span class="number">01 / 03</span></div><p>Клиенты отмечают аккуратность выполнения ремонта и внимательное отношение к автомобилю.</p><div class="source">Обобщение тем из открытых отзывов. Не дословная цитата.</div></article>
-<article class="review-card"><div class="review-card-top"><span class="review-label">Общение и согласование</span><span class="number">02 / 03</span></div><p>В отзывах упоминают объяснение необходимых работ и согласование действий с владельцем автомобиля.</p><div class="source">Обобщение тем из открытых отзывов. Не дословная цитата.</div></article>
-<article class="review-card"><div class="review-card-top"><span class="review-label">Скорость и стоимость</span><span class="number">03 / 03</span></div><p>Некоторые клиенты положительно отзываются об оперативности и соотношении цены и результата.</p><div class="source">Обобщение тем из открытых отзывов. Не дословная цитата.</div></article>
-</div></div></section>
+<div class="review-intro"><div class="overline">03 / Оценка</div><h2>Оценка мастерской</h2><div class="big">5.0 ★</div><p>В предоставленной карточке организации указано 5,0 на основе 5 оценок. Это данные карточки, а не независимая проверка.</p></div>
+<div class="review-cards"><article class="review-card"><div class="review-card-top"><span class="review-label">Информация о рейтинге</span><span class="number">5 ОЦЕНОК</span></div><p>Подробные тексты отзывов в предоставленном скриншоте не видны, поэтому мы не добавляем на сайт выдуманные цитаты или характеристики.</p></article></div>
+</div></section>
 
-<div class="contact-band"><div class="container contact-band-inner"><div><h2>Есть вопрос по автомобилю?</h2><p>Позвоните и уточните, смогут ли помочь с вашей задачей.</p></div><a class="btn" href="tel:+79836094199">+7 983 609-41-99</a></div></div>
+<div class="contact-band"><div class="container contact-band-inner"><div><h2>Нужна помощь с автомобилем?</h2><p>Позвоните в ИдеалАВТО и уточните детали.</p></div><a class="btn" href="tel:+79231667425">+7 923 166-74-25</a></div></div>
 
 <section class="section dark" id="contacts"><div class="container"><div class="section-head"><div><div class="overline">04 / Контакты</div><h2>Найдите мастерскую</h2></div><p class="section-desc">Перед поездкой позвоните: график и возможность принять автомобиль могут меняться.</p></div>
 <div class="contact-grid">
-<div class="contact-card"><h3>Связаться</h3><div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 11.2 19a19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7.7 9.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.7 2.7Z"/></svg><span><strong>+7 (983) 609-41-99</strong><small>Телефон из открытых справочников</small></span></div><div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><strong>Пн–Пт: 09:00–18:00</strong><small>Перерыв: 13:00–14:00 · выходные — уточнить</small></span></div><div class="contact-actions"><a class="btn" href="tel:+79836094199">Позвонить</a></div></div>
-<div class="contact-card"><h3>Адрес</h3><div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span><strong>ул. 40 лет Октября, 1В</strong><small>Яровое, Алтайский край, Россия</small></span></div><p style="font-size:12px;color:var(--muted);line-height:1.8;margin-top:20px">Демонстрационная страница. Точный адрес и режим работы рекомендуется подтвердить у владельца перед публикацией официального сайта.</p></div>
+<div class="contact-card"><h3>Связаться</h3><div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 11.2 19a19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 2.8a2 2 0 0 1-.6 1.8L7.7 9.6a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.8-.6l2.8.5a2 2 0 0 1 1.7 2.7Z"/></svg><span><strong>+7 (923) 166-74-25</strong><small>Телефон указан в карточке организации</small></span></div><div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><strong>Указанный график: 09:00–18:00</strong><small>Перерыв: 13:00–14:00 · дни работы лучше уточнить</small></span></div><div class="contact-actions"><a class="btn" href="tel:+79231667425">Позвонить</a> <a class="btn outline" href="https://wa.me/79231667425" target="_blank" rel="noopener">WhatsApp</a></div></div>
+<div class="contact-card"><h3>Адрес</h3><div class="contact-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span><strong>ул. Фридриха Энгельса, 24А</strong><small>658821, Славгород, Алтайский край, Россия</small></span></div><p style="font-size:12px;color:var(--muted);line-height:1.8;margin-top:20px">Адрес и график перенесены из предоставленной карточки организации. Перед поездкой рекомендуется уточнить, работает ли мастерская в выбранный день.</p></div>
 </div></div></section>
 </main>
-<footer><div class="container footer-inner"><span>© Автомастерская №1 · Яровое</span><span>Демонстрационный сайт-концепт · не официальный ресурс</span></div></footer>
-<a class="btn mobile-call" href="tel:+79836094199">Позвонить в мастерскую</a>
+<footer><div class="container footer-inner"><span>© ИдеалАВТО · Славгород</span><span>Демонстрационный сайт-концепт · не официальный ресурс мастерской</span></div></footer>
+<a class="btn mobile-call" href="tel:+79231667425">Позвонить в ИдеалАВТО</a>
 </body></html>
